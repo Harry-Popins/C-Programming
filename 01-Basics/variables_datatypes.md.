@@ -1,0 +1,66 @@
+# Variables and Data Types in C
+
+## 1. What is a Variable?
+
+A variable is a named memory location used to store data in a program.
+
+The value stored in a variable can be changed during program execution.
+
+**Example:**
+```c
+int age = 18;
+```
+Here:
+- `int` – Data type
+- `age` – Variable name
+- `18` – Value assigned to the variable
+
+## 2. Rules for Naming Variables
+
+1. A variable name can contain letters, digits and underscores.
+2. It cannot start with a digit.
+3. Spaces are not allowed.
+4. C keywords cannot be used as variable names.
+5. Variable names are case-sensitive.
+
+**Valid names:** `age`, `student_marks`, `total1`
+
+**Invalid names:** `1age`, `student marks`, `float`
+
+## 3. What are Data Types?
+
+Data types specify what kind of value a variable can store.
+
+| Data Type | Description | Example |
+|---|---|---|
+| int | Whole numbers | 25 |
+| float | Decimal numbers | 85.5 |
+| char | Single character | 'A' |
+| double | Decimal numbers with greater precision | 85.56789 |
+
+## 4. Variable Declaration and Initialization
+
+**Declaration:** Creating a variable by specifying its data type and name.
+
+```c
+int age;
+```
+
+**Initialization:** Assigning an initial value to a variable.
+
+```c
+int age = 18;
+```
+
+## 5. Format Specifiers
+
+Format specifiers tell `printf()` which type of data to display.
+
+- `%d` – Integer
+- `%f` – Float
+- `%c` – Character
+- `%lf` – Double (commonly used with `scanf()`)
+
+## 6. Conclusion
+
+Variables help us store and manage data, while data types define the kind of data that can be stored in a variable.
