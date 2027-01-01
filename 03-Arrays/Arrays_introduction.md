@@ -238,13 +238,4 @@ int main()
 
 ---
 
-## 🎯 Try Yourself
-
-Write a C program to:
-1. Create an array of five integers.
-2. Store five numbers in it.
-3. Print all five numbers using a `for` loop.
-
----
-
-**Next Topic:** Taking Array Input from the User using `scanf()`.
+ `scanf()`.
