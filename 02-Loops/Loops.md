@@ -1,4 +1,4 @@
-Loops in C
+# Loops in C
 
 ![C Programming](https://img.shields.io/badge/C_Programming-Loops-blue?style=for-the-badge)
 
